@@ -1,0 +1,30 @@
+https://www.sciencedirect.com/science/article/pii/S2352340923003669?via%3Dihub
+# bài viết về phát hiện datasets có inconsistencies
+
+1 After the superimposition of slightly different images and their masks, remarkable discrepancies can be seen in ground truth references describing the location and shape of the lesion (Fig. 1).
+Phần mask chồng chập lên phần ảnh gốc có sai khác đáng kể. 
+
+2 Even greater uncertainty occurs when the same lesion image appears in both benign and malignant collections (example shown in Fig. 2). All eight such cases are listed in table in Appendix B (Table B2). Additionally, there are two duplicates between benign and normal groups.
+hai ảnh duplicates lại được phân nhóm ác tính, lành tính và 1 số ảnh duplicates khác.
+
+3 Moreover, a significant part of the collection contains images not from the breast itself but from the axilla. It is not mentioned by the authors, although some of these images are annotated as shown in Fig. 3. We have identified 70 such cases (benign - 28, malignant - 15, normal - 27) and they are listed in Appendix B (Table B3). The images (at least 7) with a biopsy needle are also present in the dataset (Fig. 4 and Table B4 in Appendix B).
+một phần các ảnh là chụp siêu âm của vùng nách
+
+4 Many of the images have text or graphical annotations (dimensioning of detected lesions), which makes them difficult to use without additional pre-processing. Various types of annotations were found: text, overlay (text overlaying the tumor), measurement, doppler, pictogram and the number of their occurrences is shown in Table 2. These annotations are important to indicate since they often overlap the region of the lesion introducing significant disruptions in the image analysis process (especially in machine learning when measurements point tumor directly).
+các annotations như text đè lên khối u làm nhiễu dữ liệu học máy.
+
+
+========================================================================================================================
+Phân loại     Gốc    Nhân bản    Hố nách    Kim sinh thiết    Bị phân loại trùng    TỔNG SỐ ẢNH 
+========================================================================================================================
+Benign        437       103         28             0                 10             296 (205 không có chú thích)
+Malignant     210        22         15             5                  7             161 (127 không có chú thích)
+Normal        133        30         27             2                  2              72 (67 không có chú thích)
+------------------------------------------------------------------------------------------------------------------------
+TỔNG CỘNG     780       155          70            15                 19             529 (399 không có chú thích)
+========================================================================================================================
+
+Bước đầu tiên là phải lọc các ảnh này.
+
+
+II compuuter vision, phương pháp chuẩn hóa
